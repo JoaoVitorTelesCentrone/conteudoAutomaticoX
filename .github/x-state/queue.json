@@ -4313,7 +4313,7 @@
     "id": "d3b8f2dcb7b1",
     "channel": "x",
     "scheduled_at": "2026-12-08T14:00:00-03:00",
-    "status": "scheduled",
+    "status": "publishing",
     "text": "Quando a resposta depende de dados do usuário, mostre as suposições usadas. Um painel de entradas consideradas reduz discussões e acelera correções de mapeamento.",
     "source_urls": [],
     "source_title": "",
