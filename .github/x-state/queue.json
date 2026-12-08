@@ -4313,13 +4313,15 @@
     "id": "d3b8f2dcb7b1",
     "channel": "x",
     "scheduled_at": "2026-12-08T14:00:00-03:00",
-    "status": "publishing",
+    "status": "published",
     "text": "Quando a resposta depende de dados do usuário, mostre as suposições usadas. Um painel de entradas consideradas reduz discussões e acelera correções de mapeamento.",
     "source_urls": [],
     "source_title": "",
     "source": "founder_radar",
     "media_required": false,
-    "media_paths": []
+    "media_paths": [],
+    "x_post_id": "2130431878242947194",
+    "published_at": "2026-12-08T19:38:36.119739-03:00"
   },
   {
     "id": "d955804e3f73",
