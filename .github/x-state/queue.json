@@ -4167,7 +4167,7 @@
     "id": "f540d0ce2834",
     "channel": "x",
     "scheduled_at": "2026-12-08T08:00:00-03:00",
-    "status": "scheduled",
+    "status": "publishing",
     "text": "Modelos mudam, contrato não. Defina exemplos de entrada e saída como testes automatizados e rode a cada deploy, para detectar deriva antes do usuário perceber.",
     "source_urls": [],
     "source_title": "",
