@@ -4519,12 +4519,14 @@
     "id": "b5433f8664ac",
     "channel": "x",
     "scheduled_at": "2026-12-08T22:30:00-03:00",
-    "status": "publishing",
+    "status": "published",
     "text": "Releases com IA precisam de trilha de auditoria simples. Guardar entrada, versão do modelo e saída final permite reproduzir problemas sem virar caça ao fantasma no suporte.",
     "source_urls": [],
     "source_title": "",
     "source": "founder_radar",
     "media_required": false,
-    "media_paths": []
+    "media_paths": [],
+    "x_post_id": "2130560738003443811",
+    "published_at": "2026-12-09T04:10:38.656803-03:00"
   }
 ]
