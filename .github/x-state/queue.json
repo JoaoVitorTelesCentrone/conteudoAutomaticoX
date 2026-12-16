@@ -4617,13 +4617,15 @@
     "id": "51a6df93e42d",
     "channel": "x",
     "scheduled_at": "2026-12-16T11:30:00-03:00",
-    "status": "publishing",
+    "status": "published",
     "text": "Em produtos com automação, o log precisa ser legível para humanos. Use frases curtas do tipo regra aplicada e efeito, e deixe o detalhe técnico expandível para depuração.",
     "source_urls": [],
     "source_title": "",
     "source": "founder_radar",
     "media_required": false,
-    "media_paths": []
+    "media_paths": [],
+    "x_post_id": "2133295484043247618",
+    "published_at": "2026-12-16T17:17:32.918094-03:00"
   },
   {
     "id": "4eb5dabff5ad",
