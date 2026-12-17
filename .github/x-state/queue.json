@@ -4751,13 +4751,15 @@
     "id": "9797152e9c8f",
     "channel": "x",
     "scheduled_at": "2026-12-16T17:00:00-03:00",
-    "status": "publishing",
+    "status": "published",
     "text": "Quando um fluxo tem muitos parâmetros, ordene por frequência real de ajuste. O que muda pouco vai para avançado; o que muda sempre fica visível e com valores padrão bons.",
     "source_urls": [],
     "source_title": "",
     "source": "founder_radar",
     "media_required": false,
-    "media_paths": []
+    "media_paths": [],
+    "x_post_id": "2133376025048269204",
+    "published_at": "2026-12-16T22:37:35.418896-03:00"
   },
   {
     "id": "c2fe33cae941",
