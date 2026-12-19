@@ -4892,5 +4892,379 @@
     "source": "founder_radar",
     "media_required": false,
     "media_paths": []
+  },
+  {
+    "id": "9aaa1c047fff",
+    "channel": "x",
+    "scheduled_at": "2026-12-20T08:00:00-03:00",
+    "status": "scheduled",
+    "text": "Em feature com IA, qualidade não é só acurácia. Defina um conjunto pequeno de casos críticos e bloqueie deploy se algum deles piorar, mesmo que o resto melhore.",
+    "source_urls": [],
+    "source_title": "",
+    "source": "founder_radar",
+    "media_required": false,
+    "media_paths": []
+  },
+  {
+    "id": "5c091acd3524",
+    "channel": "x",
+    "scheduled_at": "2026-12-20T08:30:00-03:00",
+    "status": "scheduled",
+    "text": "Quando a resposta é longa, o primeiro parágrafo decide a percepção. Comece com conclusão e próximos passos, e deixe a explicação completa expandível para quem precisa.",
+    "source_urls": [],
+    "source_title": "",
+    "source": "founder_radar",
+    "media_required": false,
+    "media_paths": []
+  },
+  {
+    "id": "e7505ae38006",
+    "channel": "x",
+    "scheduled_at": "2026-12-20T09:00:00-03:00",
+    "status": "scheduled",
+    "text": "RAG falha muito por documento sem dono. Exija fonte, data e escopo no ingestion e descarte o resto, senão a IA mistura política antiga com regra nova no mesmo texto.",
+    "source_urls": [],
+    "source_title": "",
+    "source": "founder_radar",
+    "media_required": false,
+    "media_paths": []
+  },
+  {
+    "id": "c724b458d16c",
+    "channel": "x",
+    "scheduled_at": "2026-12-20T09:30:00-03:00",
+    "status": "scheduled",
+    "text": "Um bom modo de revisão é permitir aceitar por trecho. Separar a saída em blocos editáveis reduz medo de automação e transforma correções em atividade rápida, não em reescrita.",
+    "source_urls": [],
+    "source_title": "",
+    "source": "founder_radar",
+    "media_required": false,
+    "media_paths": []
+  },
+  {
+    "id": "4cb1f1539d03",
+    "channel": "x",
+    "scheduled_at": "2026-12-20T10:00:00-03:00",
+    "status": "scheduled",
+    "text": "Distribuição melhora quando o produto gera um artefato compartilhável que também é auditável. Inclua link estável com entrada usada e versão da regra, para circular sem ruído.",
+    "source_urls": [],
+    "source_title": "",
+    "source": "founder_radar",
+    "media_required": false,
+    "media_paths": []
+  },
+  {
+    "id": "224f30e4ecef",
+    "channel": "x",
+    "scheduled_at": "2026-12-20T10:30:00-03:00",
+    "status": "scheduled",
+    "text": "Decisão de fundador fica mais simples quando vira limite de interface. Um máximo por operação e um aviso claro evitam promessas implícitas que estouram em suporte depois.",
+    "source_urls": [],
+    "source_title": "",
+    "source": "founder_radar",
+    "media_required": false,
+    "media_paths": []
+  },
+  {
+    "id": "13cab2ab0cd2",
+    "channel": "x",
+    "scheduled_at": "2026-12-20T11:00:00-03:00",
+    "status": "scheduled",
+    "text": "Se a IA depende de dados do usuário, mostre de onde cada dado veio. Um painel de origem por campo acelera correção de mapeamento e evita debate sobre quem errou.",
+    "source_urls": [],
+    "source_title": "",
+    "source": "founder_radar",
+    "media_required": false,
+    "media_paths": []
+  },
+  {
+    "id": "e32231940380",
+    "channel": "x",
+    "scheduled_at": "2026-12-20T11:30:00-03:00",
+    "status": "scheduled",
+    "text": "Latência aceitável precisa de controle, não de desculpa. Dê opção de cancelar sem perder trabalho e mantenha o estado salvo, para a espera não virar risco de retrabalho.",
+    "source_urls": [],
+    "source_title": "",
+    "source": "founder_radar",
+    "media_required": false,
+    "media_paths": []
+  },
+  {
+    "id": "fa6957ba8567",
+    "channel": "x",
+    "scheduled_at": "2026-12-20T12:00:00-03:00",
+    "status": "scheduled",
+    "text": "Cobrança por uso funciona melhor quando aparece no momento da ação. Mostrar custo estimado antes de rodar a tarefa ajuda o usuário a escolher um modo mais barato sem frustração.",
+    "source_urls": [],
+    "source_title": "",
+    "source": "founder_radar",
+    "media_required": false,
+    "media_paths": []
+  },
+  {
+    "id": "6b66471f9e67",
+    "channel": "x",
+    "scheduled_at": "2026-12-20T12:30:00-03:00",
+    "status": "scheduled",
+    "text": "Integração de dados deve falhar com dignidade. Se uma permissão falta, permita testar com amostra local e só bloqueie o passo que realmente exige acesso, mantendo o fluxo vivo.",
+    "source_urls": [],
+    "source_title": "",
+    "source": "founder_radar",
+    "media_required": false,
+    "media_paths": []
+  },
+  {
+    "id": "5315e449c734",
+    "channel": "x",
+    "scheduled_at": "2026-12-20T13:00:00-03:00",
+    "status": "scheduled",
+    "text": "Notícias sobre agentes de IA reforçam um ponto prático. Antes de automatizar, defina quais passos exigem confirmação humana e registre a decisão, para evitar ação invisível.",
+    "source_urls": [
+      "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONnZMdy13cGMzeDI0a21sZzVYY3NUVTk0OFVRLVE4MUNaVFdZOHd1Ym9LeGVEVGpvekYzOVhUVWhFbmxLYTlDZWRZV0hnTlc2dzNVMGJTS1R2ekM3a1ZXcmppVmU2TDR6ZXFfdDJmbUo1NFlCSlZNNXJYVUw3bHhoNGhyRnZ2dGo2NFZJWk00eWxVOVZJUldtUXd3MVdZTG5BV3ZIZGhsYzZkUVJmOEd5STVXcmhMeTR6dFliMHlHcG0tZ0F0T1BTLVZTOVRBQ1FHWTNYSQ?oc=5"
+    ],
+    "source_title": "Smart Coding Lab utiliza agentes de IA para reduzir em até 75% o esforço de desenvolvimento de software - TI INSIDE Online",
+    "source": "founder_radar",
+    "media_required": false,
+    "media_paths": []
+  },
+  {
+    "id": "fdad4ba90d96",
+    "channel": "x",
+    "scheduled_at": "2026-12-20T13:30:00-03:00",
+    "status": "scheduled",
+    "text": "Parcerias para criar software com IA lembram um cuidado básico. Padronize contratos de interface entre módulos, com exemplos e testes, para trocar provedores sem quebrar UX.",
+    "source_urls": [
+      "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOURiQ1cydmZmNnp6TUI2T0w5SmVLblJ2WmxlNjM2MGhsWkhpS2JUYkI1bk9mWEVnYmpnbVpUaW5rUHFXbGVuNHM2cEZ3cm9lbG1yQXBBZy1ETWN5YWp1emJrTk95TkhZM2VpZ2tDbjc1MGFqRHRCTTl6U2RRVnhpT0J5Zjl0OHhNMVBCeGpYMjhZc0JIeFJVSDlOUE91czhkM0FfMVhjNkducl8tTTB6ZHI0TWZQZlBEVTgxbm80RC1DVEh2OTRBTlpoYUo?oc=5"
+    ],
+    "source_title": "delaware e Lovable se unem para criar software com inteligência artificial nas empresas - bra1.com.br",
+    "source": "founder_radar",
+    "media_required": false,
+    "media_paths": []
+  },
+  {
+    "id": "14a8d6dc98e1",
+    "channel": "x",
+    "scheduled_at": "2026-12-20T14:00:00-03:00",
+    "status": "scheduled",
+    "text": "Certificações de software em robôs mostram um caminho para SaaS também. Trate logs e rastreabilidade como requisito de produto, não só de engenharia, para reduzir risco.",
+    "source_urls": [
+      "https://news.google.com/rss/articles/CBMilwJBVV95cUxNRmZ2cUxObFI4UDFCa2FuRjZuT1hMMmFrWlZRQ3hUWWVzN3VuRXhJbW1kUGstVmxSWS1NbUM3dHNSQzhXS0N4Z3pXejNvM18yOXFxV05IM0tJWVl1Q3R0S3VGVkUyQUdwUkZQdHpaODJZNmFtS2wtNW9wU2JBazZ2Zzdhb1RTQWRITnBYazJvZDVWTTdjMzNZclR4X2FBMXNvMFFsUmstMGJmNDM4ZTFaLU5mbkY0QVVPdWJqbnlHZGxpU0k4VFR2ck0zbkdJOFBDam1SOFlreEMxbHF3ZHdNb1AtSGRhMDJ1UTlLTjZYYzU2R1VTWUdpRmJ1OHJEdlBmV3N0YnItRFNyV0pVTGpkRXh3ZjFnTEU?oc=5"
+    ],
+    "source_title": "LG Electronics conquista a primeira certificação UL 3115 do mundo para software de inteligência artificial em robôs - PR Newswire",
+    "source": "founder_radar",
+    "media_required": false,
+    "media_paths": []
+  },
+  {
+    "id": "875b6842f643",
+    "channel": "x",
+    "scheduled_at": "2026-12-20T14:30:00-03:00",
+    "status": "scheduled",
+    "text": "Ferramentas que aceleram desenvolvimento com IA não dispensam revisão de formato. Se a saída vira tela, valide headings, ordem e campos obrigatórios, ou a UX degrada rápido.",
+    "source_urls": [
+      "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZ0dyYlNwOTdFcV9yVTRYUi1OS3pwUjBIWEJLY1lNLTF2Nno3eGZMVkk1MFQyaU1wX25palAwZ1owX2VHc2tQVkMwZ0NIbW5Rbnk4ZC1VMlRPQ1FSR183WTFzZ1NxUmRuRmFabm0xTGhxTG1yb0xnWU5KRUVYODFnVkxVWHlMT1dpY1pVaFBRTnlYWW1aeUVocHFXWVNMQm5Y?oc=5"
+    ],
+    "source_title": "Xpand IT lança solução de IA para acelerar o desenvolvimento de software - Link To Leaders",
+    "source": "founder_radar",
+    "media_required": false,
+    "media_paths": []
+  },
+  {
+    "id": "7dacbc6c879f",
+    "channel": "x",
+    "scheduled_at": "2026-12-20T15:00:00-03:00",
+    "status": "scheduled",
+    "text": "Clareza para agir aumenta quando o próximo passo é único. Em cada tela, destaque uma ação principal e esconda o resto em opções secundárias, reduzindo indecisão e abandono.",
+    "source_urls": [],
+    "source_title": "",
+    "source": "founder_radar",
+    "media_required": false,
+    "media_paths": []
+  },
+  {
+    "id": "f3aa5e3cc401",
+    "channel": "x",
+    "scheduled_at": "2026-12-20T15:30:00-03:00",
+    "status": "scheduled",
+    "text": "Em recurso com IA, o sucesso não é só acertar, é ser editável. Saída em blocos com títulos e campos reduz retrabalho e permite que o usuário corrija sem reescrever tudo.",
+    "source_urls": [],
+    "source_title": "",
+    "source": "founder_radar",
+    "media_required": false,
+    "media_paths": []
+  },
+  {
+    "id": "ed9b9599b6a0",
+    "channel": "x",
+    "scheduled_at": "2026-12-20T16:00:00-03:00",
+    "status": "scheduled",
+    "text": "Uma boa decisão de produto corta opções na origem. Se há três modos parecidos, escolha um padrão e transforme os outros em variações automáticas, evitando configuração que ninguém mantém.",
+    "source_urls": [],
+    "source_title": "",
+    "source": "founder_radar",
+    "media_required": false,
+    "media_paths": []
+  },
+  {
+    "id": "aef903f064cc",
+    "channel": "x",
+    "scheduled_at": "2026-12-20T16:30:00-03:00",
+    "status": "scheduled",
+    "text": "RAG melhora quando o texto recuperado chega com contexto mínimo. Exibir fonte, data e trecho destacado evita confiança cega e acelera o ajuste do filtro quando vier coisa antiga.",
+    "source_urls": [],
+    "source_title": "",
+    "source": "founder_radar",
+    "media_required": false,
+    "media_paths": []
+  },
+  {
+    "id": "dd8f67840fc1",
+    "channel": "x",
+    "scheduled_at": "2026-12-20T17:00:00-03:00",
+    "status": "scheduled",
+    "text": "Qualidade em IA pede um conjunto pequeno de casos críticos com entrada e saída esperada. Se um deles piorar, a mudança não entra, mesmo que o resto pareça ter melhorado.",
+    "source_urls": [],
+    "source_title": "",
+    "source": "founder_radar",
+    "media_required": false,
+    "media_paths": []
+  },
+  {
+    "id": "bd0b9fcca54b",
+    "channel": "x",
+    "scheduled_at": "2026-12-20T17:30:00-03:00",
+    "status": "scheduled",
+    "text": "UX de automação precisa de freio visível. Um modo simular que mostra o que seria criado, alterado e removido reduz medo de clicar e diminui incidentes difíceis de desfazer.",
+    "source_urls": [],
+    "source_title": "",
+    "source": "founder_radar",
+    "media_required": false,
+    "media_paths": []
+  },
+  {
+    "id": "395e8adafa89",
+    "channel": "x",
+    "scheduled_at": "2026-12-20T18:00:00-03:00",
+    "status": "scheduled",
+    "text": "Distribuição fica mais barata quando o produto gera um artefato pronto para circular. Um link estável com resumo, anexos e permissões claras evita reunião só para explicar contexto.",
+    "source_urls": [],
+    "source_title": "",
+    "source": "founder_radar",
+    "media_required": false,
+    "media_paths": []
+  },
+  {
+    "id": "338c217f588c",
+    "channel": "x",
+    "scheduled_at": "2026-12-20T18:30:00-03:00",
+    "status": "scheduled",
+    "text": "Erros de modelo raramente são o único problema, o fluxo também falha. Se a tarefa tem etapas, salve progresso e permita retomar, para uma resposta ruim não virar recomeço total.",
+    "source_urls": [],
+    "source_title": "",
+    "source": "founder_radar",
+    "media_required": false,
+    "media_paths": []
+  },
+  {
+    "id": "770ba8dea49e",
+    "channel": "x",
+    "scheduled_at": "2026-12-20T19:00:00-03:00",
+    "status": "scheduled",
+    "text": "Custo variável vira surpresa quando é invisível no momento da ação. Mostrar estimativa antes de executar e registrar consumo por tarefa ajuda a ajustar comportamento sem bloquear trabalho.",
+    "source_urls": [],
+    "source_title": "",
+    "source": "founder_radar",
+    "media_required": false,
+    "media_paths": []
+  },
+  {
+    "id": "fc95acbf1c1e",
+    "channel": "x",
+    "scheduled_at": "2026-12-20T19:30:00-03:00",
+    "status": "scheduled",
+    "text": "Se a IA depende de parâmetros, a interface deve sugerir valores seguros. Padrões baseados no tipo de tarefa reduzem telas de ajuste e aumentam consistência do output entre usuários.",
+    "source_urls": [],
+    "source_title": "",
+    "source": "founder_radar",
+    "media_required": false,
+    "media_paths": []
+  },
+  {
+    "id": "caabebbfb677",
+    "channel": "x",
+    "scheduled_at": "2026-12-20T20:00:00-03:00",
+    "status": "scheduled",
+    "text": "A tela vazia define o padrão do produto. Preencher com um exemplo completo e realista ensina formato, limites e linguagem melhor do que instruções longas que ninguém lê.",
+    "source_urls": [],
+    "source_title": "",
+    "source": "founder_radar",
+    "media_required": false,
+    "media_paths": []
+  },
+  {
+    "id": "70c77a535565",
+    "channel": "x",
+    "scheduled_at": "2026-12-20T20:30:00-03:00",
+    "status": "scheduled",
+    "text": "Logs úteis para suporte precisam ser legíveis por humanos. Frases curtas com ação e efeito, mais um detalhe expandível, permitem diagnosticar sem abrir código ou depender de print.",
+    "source_urls": [],
+    "source_title": "",
+    "source": "founder_radar",
+    "media_required": false,
+    "media_paths": []
+  },
+  {
+    "id": "d31807d01827",
+    "channel": "x",
+    "scheduled_at": "2026-12-20T21:00:00-03:00",
+    "status": "scheduled",
+    "text": "Quando o usuário edita a saída da IA, isso é dado de produto. Guardar quais trechos foram alterados aponta onde o modelo erra e onde a UI precisa de controles mais claros.",
+    "source_urls": [],
+    "source_title": "",
+    "source": "founder_radar",
+    "media_required": false,
+    "media_paths": []
+  },
+  {
+    "id": "64f7b3510af5",
+    "channel": "x",
+    "scheduled_at": "2026-12-20T21:30:00-03:00",
+    "status": "scheduled",
+    "text": "Agentes de IA podem acelerar dev, mas exigem limites de ação. Antes de rodar em produção, defina quais comandos pedem confirmação e registre a justificativa junto do log.",
+    "source_urls": [
+      "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONnZMdy13cGMzeDI0a21sZzVYY3NUVTk0OFVRLVE4MUNaVFdZOHd1Ym9LeGVEVGpvekYzOVhUVWhFbmxLYTlDZWRZV0hnTlc2dzNVMGJTS1R2ekM3a1ZXcmppVmU2TDR6ZXFfdDJmbUo1NFlCSlZNNXJYVUw3bHhoNGhyRnZ2dGo2NFZJWk00eWxVOVZJUldtUXd3MVdZTG5BV3ZIZGhsYzZkUVJmOEd5STVXcmhMeTR6dFliMHlHcG0tZ0F0T1BTLVZTOVRBQ1FHWTNYSQ?oc=5"
+    ],
+    "source_title": "Smart Coding Lab utiliza agentes de IA para reduzir em até 75% o esforço de desenvolvimento de software - TI INSIDE Online",
+    "source": "founder_radar",
+    "media_required": false,
+    "media_paths": []
+  },
+  {
+    "id": "ce01f5f32b99",
+    "channel": "x",
+    "scheduled_at": "2026-12-20T22:00:00-03:00",
+    "status": "scheduled",
+    "text": "Parcerias para criar software com IA só escalam com contratos de interface claros. Definir exemplos de entrada e saída, mais testes, evita que troca de fornecedor quebre a experiência.",
+    "source_urls": [
+      "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOURiQ1cydmZmNnp6TUI2T0w5SmVLblJ2WmxlNjM2MGhsWkhpS2JUYkI1bk9mWEVnYmpnbVpUaW5rUHFXbGVuNHM2cEZ3cm9lbG1yQXBBZy1ETWN5YWp1emJrTk95TkhZM2VpZ2tDbjc1MGFqRHRCTTl6U2RRVnhpT0J5Zjl0OHhNMVBCeGpYMjhZc0JIeFJVSDlOUE91czhkM0FfMVhjNkducl8tTTB6ZHI0TWZQZlBEVTgxbm80RC1DVEh2OTRBTlpoYUo?oc=5"
+    ],
+    "source_title": "delaware e Lovable se unem para criar software com inteligência artificial nas empresas - bra1.com.br",
+    "source": "founder_radar",
+    "media_required": false,
+    "media_paths": []
+  },
+  {
+    "id": "21ff3adb9fec",
+    "channel": "x",
+    "scheduled_at": "2026-12-20T22:30:00-03:00",
+    "status": "scheduled",
+    "text": "Certificação de software em robôs reforça um hábito útil para SaaS com IA. Tratar rastreabilidade como requisito, com versão de modelo e entrada salva, reduz risco e retrabalho.",
+    "source_urls": [
+      "https://news.google.com/rss/articles/CBMilwJBVV95cUxNRmZ2cUxObFI4UDFCa2FuRjZuT1hMMmFrWlZRQ3hUWWVzN3VuRXhJbW1kUGstVmxSWS1NbUM3dHNSQzhXS0N4Z3pXejNvM18yOXFxV05IM0tJWVl1Q3R0S3VGVkUyQUdwUkZQdHpaODJZNmFtS2wtNW9wU2JBazZ2Zzdhb1RTQWRITnBYazJvZDVWTTdjMzNZclR4X2FBMXNvMFFsUmstMGJmNDM4ZTFaLU5mbkY0QVVPdWJqbnlHZGxpU0k4VFR2ck0zbkdJOFBDam1SOFlreEMxbHF3ZHdNb1AtSGRhMDJ1UTlLTjZYYzU2R1VTWUdpRmJ1OHJEdlBmV3N0YnItRFNyV0pVTGpkRXh3ZjFnTEU?oc=5"
+    ],
+    "source_title": "LG Electronics conquista a primeira certificação UL 3115 do mundo para software de inteligência artificial em robôs - PR Newswire",
+    "source": "founder_radar",
+    "media_required": false,
+    "media_paths": []
   }
 ]
