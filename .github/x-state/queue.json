@@ -4997,7 +4997,7 @@
     "id": "fa6957ba8567",
     "channel": "x",
     "scheduled_at": "2026-12-20T12:00:00-03:00",
-    "status": "scheduled",
+    "status": "expired",
     "text": "Cobrança por uso funciona melhor quando aparece no momento da ação. Mostrar custo estimado antes de rodar a tarefa ajuda o usuário a escolher um modo mais barato sem frustração.",
     "source_urls": [],
     "source_title": "",
@@ -5009,7 +5009,7 @@
     "id": "6b66471f9e67",
     "channel": "x",
     "scheduled_at": "2026-12-20T12:30:00-03:00",
-    "status": "scheduled",
+    "status": "expired",
     "text": "Integração de dados deve falhar com dignidade. Se uma permissão falta, permita testar com amostra local e só bloqueie o passo que realmente exige acesso, mantendo o fluxo vivo.",
     "source_urls": [],
     "source_title": "",
@@ -5021,7 +5021,7 @@
     "id": "5315e449c734",
     "channel": "x",
     "scheduled_at": "2026-12-20T13:00:00-03:00",
-    "status": "scheduled",
+    "status": "expired",
     "text": "Notícias sobre agentes de IA reforçam um ponto prático. Antes de automatizar, defina quais passos exigem confirmação humana e registre a decisão, para evitar ação invisível.",
     "source_urls": [
       "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONnZMdy13cGMzeDI0a21sZzVYY3NUVTk0OFVRLVE4MUNaVFdZOHd1Ym9LeGVEVGpvekYzOVhUVWhFbmxLYTlDZWRZV0hnTlc2dzNVMGJTS1R2ekM3a1ZXcmppVmU2TDR6ZXFfdDJmbUo1NFlCSlZNNXJYVUw3bHhoNGhyRnZ2dGo2NFZJWk00eWxVOVZJUldtUXd3MVdZTG5BV3ZIZGhsYzZkUVJmOEd5STVXcmhMeTR6dFliMHlHcG0tZ0F0T1BTLVZTOVRBQ1FHWTNYSQ?oc=5"
@@ -5035,7 +5035,7 @@
     "id": "fdad4ba90d96",
     "channel": "x",
     "scheduled_at": "2026-12-20T13:30:00-03:00",
-    "status": "scheduled",
+    "status": "expired",
     "text": "Parcerias para criar software com IA lembram um cuidado básico. Padronize contratos de interface entre módulos, com exemplos e testes, para trocar provedores sem quebrar UX.",
     "source_urls": [
       "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOURiQ1cydmZmNnp6TUI2T0w5SmVLblJ2WmxlNjM2MGhsWkhpS2JUYkI1bk9mWEVnYmpnbVpUaW5rUHFXbGVuNHM2cEZ3cm9lbG1yQXBBZy1ETWN5YWp1emJrTk95TkhZM2VpZ2tDbjc1MGFqRHRCTTl6U2RRVnhpT0J5Zjl0OHhNMVBCeGpYMjhZc0JIeFJVSDlOUE91czhkM0FfMVhjNkducl8tTTB6ZHI0TWZQZlBEVTgxbm80RC1DVEh2OTRBTlpoYUo?oc=5"
@@ -5049,7 +5049,7 @@
     "id": "14a8d6dc98e1",
     "channel": "x",
     "scheduled_at": "2026-12-20T14:00:00-03:00",
-    "status": "scheduled",
+    "status": "expired",
     "text": "Certificações de software em robôs mostram um caminho para SaaS também. Trate logs e rastreabilidade como requisito de produto, não só de engenharia, para reduzir risco.",
     "source_urls": [
       "https://news.google.com/rss/articles/CBMilwJBVV95cUxNRmZ2cUxObFI4UDFCa2FuRjZuT1hMMmFrWlZRQ3hUWWVzN3VuRXhJbW1kUGstVmxSWS1NbUM3dHNSQzhXS0N4Z3pXejNvM18yOXFxV05IM0tJWVl1Q3R0S3VGVkUyQUdwUkZQdHpaODJZNmFtS2wtNW9wU2JBazZ2Zzdhb1RTQWRITnBYazJvZDVWTTdjMzNZclR4X2FBMXNvMFFsUmstMGJmNDM4ZTFaLU5mbkY0QVVPdWJqbnlHZGxpU0k4VFR2ck0zbkdJOFBDam1SOFlreEMxbHF3ZHdNb1AtSGRhMDJ1UTlLTjZYYzU2R1VTWUdpRmJ1OHJEdlBmV3N0YnItRFNyV0pVTGpkRXh3ZjFnTEU?oc=5"
@@ -5063,7 +5063,7 @@
     "id": "875b6842f643",
     "channel": "x",
     "scheduled_at": "2026-12-20T14:30:00-03:00",
-    "status": "scheduled",
+    "status": "expired",
     "text": "Ferramentas que aceleram desenvolvimento com IA não dispensam revisão de formato. Se a saída vira tela, valide headings, ordem e campos obrigatórios, ou a UX degrada rápido.",
     "source_urls": [
       "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZ0dyYlNwOTdFcV9yVTRYUi1OS3pwUjBIWEJLY1lNLTF2Nno3eGZMVkk1MFQyaU1wX25palAwZ1owX2VHc2tQVkMwZ0NIbW5Rbnk4ZC1VMlRPQ1FSR183WTFzZ1NxUmRuRmFabm0xTGhxTG1yb0xnWU5KRUVYODFnVkxVWHlMT1dpY1pVaFBRTnlYWW1aeUVocHFXWVNMQm5Y?oc=5"
