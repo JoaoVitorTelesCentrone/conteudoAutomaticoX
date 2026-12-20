@@ -4897,13 +4897,15 @@
     "id": "9aaa1c047fff",
     "channel": "x",
     "scheduled_at": "2026-12-20T08:00:00-03:00",
-    "status": "publishing",
+    "status": "published",
     "text": "Em feature com IA, qualidade não é só acurácia. Defina um conjunto pequeno de casos críticos e bloqueie deploy se algum deles piorar, mesmo que o resto melhore.",
     "source_urls": [],
     "source_title": "",
     "source": "founder_radar",
     "media_required": false,
-    "media_paths": []
+    "media_paths": [],
+    "x_post_id": "2134682487271870572",
+    "published_at": "2026-12-20T13:09:00.245768-03:00"
   },
   {
     "id": "5c091acd3524",
