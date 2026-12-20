@@ -4983,13 +4983,15 @@
     "id": "e32231940380",
     "channel": "x",
     "scheduled_at": "2026-12-20T11:30:00-03:00",
-    "status": "publishing",
+    "status": "published",
     "text": "Latência aceitável precisa de controle, não de desculpa. Dê opção de cancelar sem perder trabalho e mantenha o estado salvo, para a espera não virar risco de retrabalho.",
     "source_urls": [],
     "source_title": "",
     "source": "founder_radar",
     "media_required": false,
-    "media_paths": []
+    "media_paths": [],
+    "x_post_id": "2134741798623076517",
+    "published_at": "2026-12-20T17:04:41.158316-03:00"
   },
   {
     "id": "fa6957ba8567",
