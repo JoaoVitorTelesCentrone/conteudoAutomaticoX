@@ -4897,7 +4897,7 @@
     "id": "9aaa1c047fff",
     "channel": "x",
     "scheduled_at": "2026-12-20T08:00:00-03:00",
-    "status": "scheduled",
+    "status": "publishing",
     "text": "Em feature com IA, qualidade não é só acurácia. Defina um conjunto pequeno de casos críticos e bloqueie deploy se algum deles piorar, mesmo que o resto melhore.",
     "source_urls": [],
     "source_title": "",
