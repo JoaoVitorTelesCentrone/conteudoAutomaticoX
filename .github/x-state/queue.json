@@ -5077,7 +5077,7 @@
     "id": "7dacbc6c879f",
     "channel": "x",
     "scheduled_at": "2026-12-20T15:00:00-03:00",
-    "status": "scheduled",
+    "status": "publishing",
     "text": "Clareza para agir aumenta quando o próximo passo é único. Em cada tela, destaque uma ação principal e esconda o resto em opções secundárias, reduzindo indecisão e abandono.",
     "source_urls": [],
     "source_title": "",
