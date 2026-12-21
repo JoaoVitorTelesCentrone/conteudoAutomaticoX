@@ -5151,13 +5151,15 @@
     "id": "395e8adafa89",
     "channel": "x",
     "scheduled_at": "2026-12-20T18:00:00-03:00",
-    "status": "publishing",
+    "status": "published",
     "text": "Distribuição fica mais barata quando o produto gera um artefato pronto para circular. Um link estável com resumo, anexos e permissões claras evita reunião só para explicar contexto.",
     "source_urls": [],
     "source_title": "",
     "source": "founder_radar",
     "media_required": false,
-    "media_paths": []
+    "media_paths": [],
+    "x_post_id": "2134841702259048877",
+    "published_at": "2026-12-20T23:41:40.062299-03:00"
   },
   {
     "id": "338c217f588c",
